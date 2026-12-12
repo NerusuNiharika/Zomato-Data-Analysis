@@ -87,5 +87,3 @@ Based on this analysis:
 
 ## 👩‍💻 Author
 **Nerusu Sai Niharika**  
-Student | Aspiring Data Analyst  
-📧 [nerusuniharika15@gmail.com]
